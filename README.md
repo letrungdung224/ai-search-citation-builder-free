@@ -1,2 +1,22 @@
-# ai-search-citation-builder-free
-Free version of the AI Search Citation Builder skill. Pro version available on Agensi.
+# AI Search Citation Builder (GEO) — Free Starter
+
+Make pages citable by AI search: answer-first structure, entity clarity, evidence blocks and a citation-readiness score.
+
+**English:** A free starter edition by Le Trung Dung: the core workflow and checklist. The Pro edition on Agensi adds the full playbook, scoring rubric, templates, worked examples and a validator script.
+
+**Tiếng Việt:** Bản khởi đầu miễn phí của Lê Trung Dũng: quy trình cốt lõi và danh sách kiểm tra. Bản Pro trên Agensi có thêm playbook đầy đủ, thang điểm, mẫu biểu, ví dụ làm thật và script kiểm tra.
+
+## Core workflow
+1. Pick one question per page that a real buyer actually asks
+2. Put a direct 40-60 word answer in the first screen
+3. Add evidence: numbers, dates, named sources, worked examples
+4. Make entities unambiguous: who, what, where, since when
+5. Add FAQ blocks that mirror real follow-up questions
+6. Score citation readiness and fix the lowest block first
+
+## Deliverables
+- Citation-readiness score 0-100
+- Answer-first page outline
+- Evidence and FAQ blocks ready to paste
+
+MIT licence. Contributions welcome — see CONTRIBUTING.md.
